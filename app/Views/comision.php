@@ -15,7 +15,7 @@
     <div class="card shadow-sm mb-4">
         <div class="card-header fw-bold">Calcular comisión</div>
         <div class="card-body">
-            <form method="get" action="<?= site_url('/') ?>" class="row g-3">
+            <form method="get" action="/" class="row g-3">
                 <div class="col-md-4">
                     <label class="form-label" for="inicio">Fecha inicio</label>
                     <input type="date" class="form-control" id="inicio" name="inicio" value="<?= esc($inicio) ?>" required>
