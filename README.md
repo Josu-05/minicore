@@ -28,11 +28,9 @@ Tablas `vendedores`, `ventas` y `reglas`.
 6. `php spark serve` y abrir http://localhost:8080
 
 ## Enlaces
-- Aplicación desplegada: pendiente
-- Video: pendiente
+- Aplicación desplegada: https://minicore-lyis.onrender.com
+- Video: https://youtu.be/YZTEPp95PQI
 - Documentación de CodeIgniter 4: https://codeigniter.com/user_guide/
-- Videos de aprendizaje: pendiente
 
 ## Contacto
 Josué Villalva
-
