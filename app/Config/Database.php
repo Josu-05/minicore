@@ -200,5 +200,10 @@ class Database extends Config
         if (ENVIRONMENT === 'testing') {
             $this->defaultGroup = 'tests';
         }
+
+        // TiDB Cloud exige una conexión cifrada
+        if ($ca = env('DB_SSL_CA')) {
+            $this->default['encrypt'] = ['ssl_ca' => $ca, 'ssl_verify' => true];
+        }
     }
 }
