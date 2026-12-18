@@ -34,4 +34,5 @@ Tablas `vendedores`, `ventas` y `reglas`.
 
 ## Contacto
 josue.villalva@udla.edu.ec
+
 josuevillalva05@hotmail.com
