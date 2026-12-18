@@ -33,4 +33,5 @@ Tablas `vendedores`, `ventas` y `reglas`.
 - Documentación de CodeIgniter 4: https://codeigniter.com/user_guide/
 
 ## Contacto
-Josué Villalva
+josue.villalva@udla.edu.ec
+josuevillalva05@hotmail.com
